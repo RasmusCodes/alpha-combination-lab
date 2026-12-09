@@ -62,7 +62,7 @@ against equal weighting under one walk-forward protocol fixed in advance:
 
 | Experiment | What it asks | Hypotheses |
 |---|---|---|
-| E1 synthetic | Can each method find the truth when we know it? (positive controls) | as pre-registered |
+| E1 synthetic | Can each method find the truth when it is known? (positive controls) | as pre-registered |
 | E2 main | Do complex methods beat equal weights out of sample, after costs? | H1-H4, H7 |
 | E3 robustness | Rolling windows, one-standard-error rule, quintiles, high costs, subperiods | secondary |
 | E4 leakage | How much do shuffled or purged cross-validation flatter the validation score? | H9 |
